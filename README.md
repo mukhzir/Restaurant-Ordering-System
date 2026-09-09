@@ -1,9 +1,5 @@
 # Restaurant Ordering System
-
-## CS4092 Final Project
-
-**Student:** Muslim Khzir  
-**Course:** Database Design and Development   
+ 
 
 ## Project Description
 
