@@ -1,0 +1,15 @@
+name: MySQL checkout
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  checkout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Exercise the CLI against a seeded MySQL database
+        run: docker compose run --build --rm -T app python -m unittest discover -s tests -v

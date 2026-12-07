@@ -1,0 +1,6 @@
+*
+!requirements.txt
+!src/
+!src/*.py
+!tests/
+!tests/*.py

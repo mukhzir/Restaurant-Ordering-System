@@ -2,8 +2,7 @@
 -- CS4092 Final Project
 -- Student: Muslim Khzir
 
-DROP DATABASE IF EXISTS cs4092_restaurant;
-CREATE DATABASE cs4092_restaurant;
+CREATE DATABASE IF NOT EXISTS cs4092_restaurant;
 USE cs4092_restaurant;
 
 CREATE TABLE customer (
